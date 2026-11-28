@@ -7,6 +7,7 @@ This project is an end-to-end **customer analytics and business intelligence sol
 
 Positioned as a practical analytics portfolio project, the repository demonstrates the ability to build a lightweight but complete **data-to-dashboard pipeline**: ingesting raw data, standardizing and enriching fields, loading curated data into a relational database, writing business-facing SQL, and enabling downstream executive reporting through BI.
 
+
 ---
 
 
